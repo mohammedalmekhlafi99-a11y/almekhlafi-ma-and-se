@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohammedalmekhlafi99-a11y.github.io/almekhlafi-ma-and-se/sitemap.xml
